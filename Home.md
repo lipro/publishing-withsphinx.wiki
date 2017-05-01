@@ -32,3 +32,6 @@
      Sphinx extension that adds traceability within documentation
    * [sphinxcontrib-traceability](https://www.versioneye.com/python/sphinxcontrib-traceability):
      Sphinx extension that adds traceability within documentation
+1. Sphinx themes at VersionEye:
+   * [sphinx-rtd-theme](https://www.versioneye.com/python/sphinx_rtd_theme):
+     ReadTheDocs.org theme for Sphinx

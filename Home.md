@@ -18,3 +18,5 @@
      Sphinx extension that obfuscation embedded E-Mail addresses
    * [sphinxcontrib-embedly](https://www.versioneye.com/python/sphinxcontrib-embedly):
      Sphinx extension that add references to web content over the Embed.ly REST API
+   * [sphinxcontrib-inlinesyntaxhighlight](https://www.versioneye.com/python/sphinxcontrib-inlinesyntaxhighlight):
+     Inline Syntax Highlighting for Sphinx

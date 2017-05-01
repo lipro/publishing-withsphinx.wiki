@@ -16,6 +16,8 @@
      Code coverage measurement for Python
    * [coveralls](https://www.versioneye.com/python/coveralls):
      Show coverage stats online via coveralls.io
+   * [flake8](https://www.versioneye.com/python/flake8):
+     A modular source code checker for Python using pep8, pyflakes & Co.
    * [mock](https://www.versioneye.com/python/mock):
      A Python mocking and patching library for testing
    * [nose](https://www.versioneye.com/python/nose):

@@ -14,3 +14,5 @@
      Sphinx extension for bibtex style references
    * [sphinxcontrib-blockdiag](https://www.versioneye.com/python/sphinxcontrib-blockdiag)
      Sphinx extension that decodes embedded blockdiag specification
+   * [sphinxcontrib-email](https://www.versioneye.com/python/sphinxcontrib-email):
+     Sphinx extension that obfuscation embedded E-Mail addresses

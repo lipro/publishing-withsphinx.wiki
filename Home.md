@@ -12,6 +12,8 @@
 1. Python tools and utilities at VersionEye:
    * [check-manifest](https://www.versioneye.com/python/check-manifest):
      Check MANIFEST.in in a Python source package for completeness
+   * [coverage](https://www.versioneye.com/python/coverage):
+     Code coverage measurement for Python
    * [mock](https://www.versioneye.com/python/mock):
      A Python mocking and patching library for testing
    * [nose](https://www.versioneye.com/python/nose):

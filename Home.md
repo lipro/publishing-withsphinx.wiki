@@ -16,3 +16,5 @@
      Sphinx extension that decodes embedded blockdiag specification
    * [sphinxcontrib-email](https://www.versioneye.com/python/sphinxcontrib-email):
      Sphinx extension that obfuscation embedded E-Mail addresses
+   * [sphinxcontrib-embedly](https://www.versioneye.com/python/sphinxcontrib-embedly):
+     Sphinx extension that add references to web content over the Embed.ly REST API

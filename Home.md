@@ -35,3 +35,6 @@
 1. Sphinx themes at VersionEye:
    * [sphinx-rtd-theme](https://www.versioneye.com/python/sphinx_rtd_theme):
      ReadTheDocs.org theme for Sphinx
+1. Sphinx tools and utilities at VersionEye:
+   * [sphinx-testing](https://www.versioneye.com/python/sphinx-testing):
+     Testing utility classes and functions for Sphinx extensions

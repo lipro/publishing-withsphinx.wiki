@@ -14,6 +14,8 @@
      Check MANIFEST.in in a Python source package for completeness
    * [WebOb](https://www.versioneye.com/python/webob):
      WSGI request and response object
+   * [wheel](https://www.versioneye.com/python/wheel):
+     A built-package format for Python
 1. Sphinx extensions at VersionEye:
    * [sphinx-argparse](https://www.versioneye.com/python/sphinx-argparse):
      Sphinx extension that automatically document argparse commands and options

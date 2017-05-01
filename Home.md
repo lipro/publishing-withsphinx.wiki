@@ -22,3 +22,5 @@
      Inline Syntax Highlighting for Sphinx
    * [sphinxcontrib-programoutput](https://www.versioneye.com/python/sphinxcontrib-programoutput):
      Sphinx extension to include program output
+   * [sphinxcontrib-spelling](https://www.versioneye.com/python/sphinxcontrib-spelling):
+     Sphinx extension to run spell tests over all parts of Sphinx documents

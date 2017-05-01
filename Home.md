@@ -28,3 +28,5 @@
      Sphinx extension to run spell tests over all parts of Sphinx documents
    * [sphinxcontrib-tikz](https://www.versioneye.com/python/sphinxcontrib-tikz):
      Sphinx extension that decodes embedded TikZ specification
+   * [sphinxcontrib-traceables](https://www.versioneye.com/python/sphinxcontrib-traceables):
+     Sphinx extension that adds traceability within documentation

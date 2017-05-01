@@ -30,3 +30,5 @@
      Sphinx extension that decodes embedded TikZ specification
    * [sphinxcontrib-traceables](https://www.versioneye.com/python/sphinxcontrib-traceables):
      Sphinx extension that adds traceability within documentation
+   * [sphinxcontrib-traceability](https://www.versioneye.com/python/sphinxcontrib-traceability):
+     Sphinx extension that adds traceability within documentation

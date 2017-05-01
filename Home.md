@@ -9,6 +9,9 @@
      The Reportlab Toolkit
    * [Sphinx](https://www.versioneye.com/python/sphinx):
      Python documentation generator
+1. Python tools and utilities at VersionEye:
+   * [check-manifest](https://www.versioneye.com/python/check-manifest):
+     Check MANIFEST.in in a Python source package for completeness
 1. Sphinx extensions at VersionEye:
    * [sphinx-argparse](https://www.versioneye.com/python/sphinx-argparse):
      Sphinx extension that automatically document argparse commands and options

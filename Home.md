@@ -20,3 +20,5 @@
      Sphinx extension that add references to web content over the Embed.ly REST API
    * [sphinxcontrib-inlinesyntaxhighlight](https://www.versioneye.com/python/sphinxcontrib-inlinesyntaxhighlight):
      Inline Syntax Highlighting for Sphinx
+   * [sphinxcontrib-programoutput](https://www.versioneye.com/python/sphinxcontrib-programoutput):
+     Sphinx extension to include program output

@@ -12,6 +12,8 @@
 1. Python tools and utilities at VersionEye:
    * [check-manifest](https://www.versioneye.com/python/check-manifest):
      Check MANIFEST.in in a Python source package for completeness
+   * [nose](https://www.versioneye.com/python/nose):
+     nose extends unittest to make testing easier
    * [tox](https://www.versioneye.com/python/tox):
      virtualenv-based automation of test activities
    * [WebOb](https://www.versioneye.com/python/webob):

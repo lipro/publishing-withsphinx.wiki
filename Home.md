@@ -14,6 +14,8 @@
      Check MANIFEST.in in a Python source package for completeness
    * [coverage](https://www.versioneye.com/python/coverage):
      Code coverage measurement for Python
+   * [coveralls](https://www.versioneye.com/python/coveralls):
+     Show coverage stats online via coveralls.io
    * [mock](https://www.versioneye.com/python/mock):
      A Python mocking and patching library for testing
    * [nose](https://www.versioneye.com/python/nose):

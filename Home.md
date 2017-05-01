@@ -8,3 +8,5 @@
 1. Sphinx extensions at VersionEye:
    * [sphinx-argparse](https://www.versioneye.com/python/sphinx-argparse):
      Sphinx extension that automatically document argparse commands and options
+   * [sphinxcontrib-ansi](https://www.versioneye.com/python/sphinxcontrib-ansi):
+     Sphinx extension that decodes ANSI code sequencies

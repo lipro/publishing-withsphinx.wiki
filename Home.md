@@ -12,6 +12,8 @@
 1. Python tools and utilities at VersionEye:
    * [check-manifest](https://www.versioneye.com/python/check-manifest):
      Check MANIFEST.in in a Python source package for completeness
+   * [WebOb](https://www.versioneye.com/python/webob):
+     WSGI request and response object
 1. Sphinx extensions at VersionEye:
    * [sphinx-argparse](https://www.versioneye.com/python/sphinx-argparse):
      Sphinx extension that automatically document argparse commands and options

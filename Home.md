@@ -3,10 +3,12 @@
 ## Ragbag for references
 
 1. [Favorite packages](https://www.versioneye.com/users/rexut/favoritepackages) at VersionEye:
-   * [Sphinx](https://www.versioneye.com/python/sphinx):
-     Python documentation generator
+   * [Python](https://www.versioneye.com/python):
+     A high-level object-oriented programming language
    * [Reportlab](https://www.versioneye.com/python/reportlab):
      The Reportlab Toolkit
+   * [Sphinx](https://www.versioneye.com/python/sphinx):
+     Python documentation generator
 1. Sphinx extensions at VersionEye:
    * [sphinx-argparse](https://www.versioneye.com/python/sphinx-argparse):
      Sphinx extension that automatically document argparse commands and options

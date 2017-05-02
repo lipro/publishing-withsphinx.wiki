@@ -33,6 +33,8 @@
      Sphinx extension that automatically document argparse commands and options
    * [sphinxcontrib-ansi](https://www.versioneye.com/python/sphinxcontrib-ansi):
      Sphinx extension that decodes embedded ANSI code sequencies
+   * [sphinxcontrib-autoprogram](https://www.versioneye.com/python/sphinxcontrib-autoprogram)
+     Sphinx extension for an automated way to document CLI programs
    * [sphinxcontrib-bibtex](https://www.versioneye.com/python/sphinxcontrib-bibtex):
      Sphinx extension for bibtex style references
    * [sphinxcontrib-blockdiag](https://www.versioneye.com/python/sphinxcontrib-blockdiag)
